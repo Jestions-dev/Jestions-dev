@@ -4,15 +4,15 @@
 
 # Jestions
 
-本科生，写点让 agent 顺手、让桌面好看的东西。
+「 我独自满级 」
 
-<sub><i>An undergraduate building small tools for agents and desktops.</i></sub>
+<sub><i>Max level, solo.</i></sub>
 
 <br />
 
-<a href="https://github.com/Jestions-dev/dsh-download-server"><img src="https://img.shields.io/github/stars/Jestions-dev/dsh-download-server?label=DLS%20stars&color=f59e0b" alt="DLS stars" /></a>
 <a href="https://github.com/Jestions-dev?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJestions-dev%2FJestions-dev%2Fmain%2Fstats.json&query=%24.totalStars&label=total%20stars&color=f59e0b&suffix=%20across%20" alt="total stars" /><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJestions-dev%2FJestions-dev%2Fmain%2Fstats.json&query=%24.repoCount&label=&color=f59e0b" alt="repo count" /></a>
-<a href="https://github.com/Jestions-dev/BlueFatFish"><img src="https://img.shields.io/github/stars/Jestions-dev/BlueFatFish?label=BlueFatFish%20stars&color=3b82f6" alt="BlueFatFish stars" /></a>
+<img src="https://img.shields.io/badge/%E9%93%B6%E7%8B%BC-Lv999-7c3aed" alt="银狼 Lv999" />
+<img src="https://img.shields.io/badge/%E9%93%B6%E6%B2%B3%E6%97%A0%E6%95%8C%E9%AA%87%E5%AE%A2-online-22c55e" alt="银河无敌骇客" />
 <img src="https://img.shields.io/badge/%E9%85%92%E7%8B%90-JiuHu-EBCB8B?labelColor=2B2B3D" alt="JiuHu" />
 
 </div>
