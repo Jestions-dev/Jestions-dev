@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="preview.gif" width="180" alt="酒狐 · JiuHu" />
+<img src="silverwolf.gif" width="200" alt="银狼 SilverWolf · Lv.999" />
 
 # Jestions
 
