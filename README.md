@@ -95,20 +95,21 @@
   </tr>
 </table>
 
-<div align="center">
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img src="side.gif" width="330" align="middle" alt="SilverWolf" />
-&nbsp;&nbsp;
-<a href="https://ghfind.com/u/jestions-dev?ref=badge">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/jestions-dev?theme=dark&lang=en" />
-    <img src="https://ghfind.com/api/card/mini/jestions-dev?theme=light&lang=en" alt="GitHub Roast score card" width="340" align="middle" />
-  </picture>
-</a>
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="56%" align="right" valign="middle">
+      <img src="side.gif" width="330" alt="银狼 SilverWolf" />
+    </td>
+    <td width="44%" align="left" valign="middle">
+      <a href="https://ghfind.com/u/jestions-dev?ref=badge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/jestions-dev?theme=dark&lang=zh" />
+          <img src="https://ghfind.com/api/card/mini/jestions-dev?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="330" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
