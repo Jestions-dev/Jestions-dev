@@ -104,8 +104,8 @@
       <img src="panels.gif" width="300" alt="SilverWolf panels" /><br />
       <a href="https://ghfind.com/u/jestions-dev?ref=badge">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/jestions-dev?theme=dark&lang=zh" />
-          <img src="https://ghfind.com/api/card/mini/jestions-dev?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="300" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/jestions-dev?theme=dark&lang=en" />
+          <img src="https://ghfind.com/api/card/mini/jestions-dev?theme=light&lang=en" alt="GitHub Roast 评分卡" width="300" />
         </picture>
       </a>
     </td>
