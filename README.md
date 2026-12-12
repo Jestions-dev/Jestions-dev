@@ -110,6 +110,7 @@
       </a>
     </td>
     <td width="15%" align="left" valign="top">
+      <br /><br />
       <img src="strip.gif" width="130" alt="SilverWolf strip" />
     </td>
   </tr>
