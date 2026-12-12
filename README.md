@@ -97,11 +97,10 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="right" valign="middle">
+    <td width="45%" align="right" valign="middle">
       <img src="side.gif" width="330" alt="SilverWolf" />
     </td>
-    <td width="50%" align="left" valign="middle">
-      <img src="strip.gif" width="140" align="right" alt="SilverWolf strip" />
+    <td width="38%" align="left" valign="middle">
       <img src="panels.gif" width="300" alt="SilverWolf panels" /><br />
       <a href="https://ghfind.com/u/jestions-dev?ref=badge">
         <picture>
@@ -109,6 +108,9 @@
           <img src="https://ghfind.com/api/card/mini/jestions-dev?theme=light&lang=en" alt="GitHub Roast 评分卡" width="300" />
         </picture>
       </a>
+    </td>
+    <td width="17%" align="left" valign="top">
+      <img src="strip.gif" width="140" alt="SilverWolf strip" />
     </td>
   </tr>
 </table>
