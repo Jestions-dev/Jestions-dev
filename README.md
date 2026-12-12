@@ -95,17 +95,11 @@
   </tr>
 </table>
 
----
-
 <div align="center">
 
 <sub>以「可以乱，不能脏」为施工标准 · Built with 紊乱的秩序</sub>
 
-</div>
-
----
-
-<div align="center">
+<br /><br />
 
 <a href="https://ghfind.com/u/jestions-dev?ref=badge">
   <picture>
@@ -113,7 +107,5 @@
     <img src="https://ghfind.com/api/card/mini/jestions-dev?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
   </picture>
 </a>
-
-<sub>别人家的评分 · <a href="https://ghfind.com/u/jestions-dev">ghfind.com</a>（它自己算的，每日更新）</sub>
 
 </div>
