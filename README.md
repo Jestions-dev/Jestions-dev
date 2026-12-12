@@ -101,6 +101,7 @@
       <img src="side.gif" width="330" alt="SilverWolf" />
     </td>
     <td width="50%" align="left" valign="middle">
+      <img src="strip.gif" width="140" align="right" alt="SilverWolf strip" />
       <img src="panels.gif" width="300" alt="SilverWolf panels" /><br />
       <a href="https://ghfind.com/u/jestions-dev?ref=badge">
         <picture>
