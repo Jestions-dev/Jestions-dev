@@ -1,11 +1,11 @@
 {
-  "totalStars": 1528,
+  "totalStars": 1557,
   "repoCount": 14,
-  "updatedAt": "2026-12-29T10:53:22.646Z",
+  "updatedAt": "2026-12-30T10:40:05.609Z",
   "top": [
     {
       "name": "dsh-download-server",
-      "stars": 897
+      "stars": 925
     },
     {
       "name": "BlueFatFish",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Desktop-MCP",
-      "stars": 94
+      "stars": 95
     },
     {
       "name": "Firefly-Memory-Bank",
